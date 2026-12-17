@@ -1,0 +1,20 @@
+Fitter Status : Successful - Thu Dec 17 09:08:13 2026
+Quartus Prime Version : 18.1.0 Build 625 09/12/2018 SJ Lite Edition
+Revision Name : top_soc_fft
+Top-level Entity Name : top_soc_fft
+Family : Cyclone V
+Device : 5CSXFC6D6F31C6
+Timing Models : Final
+Logic utilization (in ALMs) : 4,800 / 41,910 ( 11 % )
+Total registers : 2834
+Total pins : 67 / 499 ( 13 % )
+Total virtual pins : 0
+Total block memory bits : 535,552 / 5,662,720 ( 9 % )
+Total RAM Blocks : 69 / 553 ( 12 % )
+Total DSP Blocks : 16 / 112 ( 14 % )
+Total HSSI RX PCSs : 0 / 9 ( 0 % )
+Total HSSI PMA RX Deserializers : 0 / 9 ( 0 % )
+Total HSSI TX PCSs : 0 / 9 ( 0 % )
+Total HSSI PMA TX Serializers : 0 / 9 ( 0 % )
+Total PLLs : 0 / 15 ( 0 % )
+Total DLLs : 0 / 4 ( 0 % )

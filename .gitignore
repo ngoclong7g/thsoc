@@ -1,0 +1,25 @@
+# Quartus build caches & temporary files
+db/
+incremental_db/
+.qsys_edit/
+*.qws
+*.bak
+*~
+*.log
+
+# ModelSim compiled library & waveform artifacts
+sim/work/
+sim/transcript
+sim/*.wlf
+sim/modelsim.ini
+
+# Nios II Eclipse workspace metadata & intermediate object files
+software/.metadata/
+software/RemoteSystemsTempFiles/
+software/*/obj/
+software/bai1_bsp/obj/
+software/bai1/bai1.map
+software/bai1/bai1.objdump
+
+# Archived legacy files
+_archive_old/
